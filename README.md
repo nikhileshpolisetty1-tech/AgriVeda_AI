@@ -207,3 +207,4 @@ AgriVeda_AI/
 │   └── assets/                  # Hero landscape & 3D WebP toolkit illustrations
 └── docs/                        # Architecture specs, API contracts & QA audit logs
 ```
+hi
